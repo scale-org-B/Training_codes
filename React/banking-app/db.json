@@ -1,0 +1,32 @@
+{
+  "accounts": [
+    {
+      "id": "1",
+      "accountNumber": "ABC1234",
+      "accountType": "Savings Account",
+      "balance": 2500
+    },
+    {
+      "id": "2",
+      "accountNumber": "DEF5678",
+      "accountType": "Current Account",
+      "balance": 50000
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1",
+      "accountNumber": "ABC1234",
+      "type": "credit",
+      "amount": 1000,
+      "date": "12/08/2026, 10:30:00"
+    },
+    {
+      "id": "2",
+      "accountNumber": "DEF5678",
+      "type": "debit",
+      "amount": 5000,
+      "date": "12/08/2026, 11:00:00"
+    }
+  ]
+}

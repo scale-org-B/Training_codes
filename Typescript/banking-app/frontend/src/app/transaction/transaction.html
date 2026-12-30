@@ -1,0 +1,22 @@
+<h2>Transaction History</h2>
+
+<table border="1">
+
+<tr>
+  <th>ID</th>
+  <th>Type</th>
+  <th>Amount</th>
+  <th>Date</th>
+</tr>
+
+
+<tr *ngFor="let transaction of transactions">
+
+  <td>{{transaction.id}}</td>
+  <td>{{transaction.type}}</td>
+  <td>{{transaction.amount}}</td>
+  <td>{{transaction.date}}</td>
+
+</tr>
+
+</table>

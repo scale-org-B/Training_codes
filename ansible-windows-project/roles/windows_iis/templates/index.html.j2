@@ -1,0 +1,9 @@
+<html>
+  <head>
+    <title>{{ homepage_title }}</title>
+  </head>
+  <body>
+    <h1>{{ homepage_message }}</h1>
+    <p>Deployed to {{ ansible_hostname | default(inventory_hostname) }} on {{ ansible_date_time.date | default('') }}.</p>
+  </body>
+</html>

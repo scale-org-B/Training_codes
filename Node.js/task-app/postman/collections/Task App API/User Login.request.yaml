@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:3000/users/login
+method: POST
+body:
+  type: text
+  content: |-
+    {
+      "email": "test@example.com",
+      "password": "MyPass777"
+    }
+order: 2000

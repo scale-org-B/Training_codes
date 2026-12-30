@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3000/users/me
+method: PATCH
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Updated Name"
+    }
+order: 4000

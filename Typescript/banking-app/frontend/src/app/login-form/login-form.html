@@ -1,0 +1,70 @@
+<div class="login-container">
+
+  <h2>IBM Bank Login</h2>
+
+  <form
+    [formGroup]="loginForm"
+    (ngSubmit)="submitForm()">
+
+    <div class="form-group">
+
+      <label>Name</label>
+
+      <input
+        type="text"
+        formControlName="username"
+        placeholder="Enter your name">
+
+      <small
+        *ngIf="loginForm.get('username')?.invalid && loginForm.get('username')?.touched">
+        Name is required.
+      </small>
+
+    </div>
+
+    <br>
+
+    <div class="form-group">
+
+      <label>Password</label>
+
+      <input
+        type="password"
+        formControlName="password"
+        placeholder="Enter your password">
+
+      <small
+        *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
+        Password is required.
+      </small>
+      <hr>
+<p>
+  Don't have an account?
+
+  <a routerLink="/register">
+    Register
+  </a>
+
+</p>
+
+    </div>
+
+    <br>
+
+    <button
+      type="submit"
+      [disabled]="loginForm.invalid">
+
+      Login
+
+    </button>
+
+    <br><br>
+
+    <p style="color:red" *ngIf="errorMessage">
+      {{ errorMessage }}
+    </p>
+
+  </form>
+
+</div>

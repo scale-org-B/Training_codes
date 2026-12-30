@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1c8ea4c2-2568-49e7-8894-ec2b41b2c366" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Monika-1733"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Monika-1733/Training_codes.git",
+    "accountId": "c76c8b78-913c-4fbc-99fb-bfe7bb345f6e"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000830978548304" />
+      <entry key="S2" value="1.2859348207646382" />
+      <entry key="S5" value="2.159147099229936" />
+      <entry key="S10" value="4.188755198947242" />
+      <entry key="S30" value="10.864957393448881" />
+      <entry key="S60" value="14.894421021889816" />
+      <entry key="M2" value="17.626138822455363" />
+      <entry key="M5" value="19.563701133524905" />
+      <entry key="M10" value="20.266492115904377" />
+      <entry key="M15" value="20.507511556029385" />
+      <entry key="M30" value="20.75199627346873" />
+      <entry key="H1" value="20.875554867879462" />
+      <entry key="H2" value="20.937666189590097" />
+      <entry key="H4" value="20.968805230124016" />
+      <entry key="D1" value="20.99479699703721" />
+      <entry key="W1" value="20.999256618913588" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.729357143838699E-14" />
+      <entry key="MS500" value="0.0027600807957899954" />
+      <entry key="S2" value="0.49503047377441095" />
+      <entry key="S5" value="1.6899356718547318" />
+      <entry key="S10" value="3.8738486848955476" />
+      <entry key="S30" value="10.621262528316803" />
+      <entry key="S60" value="14.715231958189992" />
+      <entry key="M2" value="17.514712890072982" />
+      <entry key="M5" value="19.512536939172676" />
+      <entry key="M10" value="20.23967653765624" />
+      <entry key="M15" value="20.489349546604096" />
+      <entry key="M30" value="20.742769986117835" />
+      <entry key="H1" value="20.870904868981313" />
+      <entry key="H2" value="20.935331908733144" />
+      <entry key="H4" value="20.967635760843972" />
+      <entry key="D1" value="20.994601761315206" />
+      <entry key="W1" value="20.999228720147713" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3HRQasNe7tp47lCjgKyMKOBzwkT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Node.js.account.ts.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/MonikaM/Desktop/Taining_codes/Typescript/banking-app",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "C:\\Users\\MonikaM\\Desktop\\Taining_codes\\Typescript\\banking-app\\frontend\\node_modules\\typescript\\lib"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.258" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.258" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1c8ea4c2-2568-49e7-8894-ec2b41b2c366" name="Changes" comment="" />
+      <created>1785828472269</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785828472269</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+    <option name="exactExcludedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/frontend/src/main.js" />
+        <option value="$PROJECT_DIR$/frontend/src/main.server.js" />
+        <option value="$PROJECT_DIR$/frontend/src/server.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/app.config.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/app.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/app.config.server.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/app.routes.server.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/app.routes.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/models/transaction.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/fund-transfer/fund-transfer.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/transaction/transaction.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/services/transaction.service.js" />
+        <option value="$PROJECT_DIR$/frontend/src/app/dashboard/dashboard.js" />
+      </list>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,11 @@
+<nav class="top-nav">
+  <div class="brand">IBMBank</div>
+  <div class="nav-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Dashboard</a>
+    <a routerLink="/transactions" routerLinkActive="active">Transactions</a>
+  </div>
+</nav>
+
+<main class="app-shell">
+  <router-outlet />
+</main>

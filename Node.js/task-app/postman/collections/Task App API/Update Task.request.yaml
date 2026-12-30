@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:3000/tasks/:id
+method: PATCH
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+pathVariables:
+  id: ""
+body:
+  type: text
+  content: |-
+    {
+      "completed": true
+    }
+order: 11000

@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:3000/tasks?completed=false&limit=5&skip=0&sortBy=createdAt:desc
+method: GET
+headers:
+  Authorization: Bearer {{token}}
+queryParams:
+  completed: "false"
+  limit: "5"
+  skip: "0"
+  sortBy: createdAt:desc
+order: 9000

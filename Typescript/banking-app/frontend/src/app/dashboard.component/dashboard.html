@@ -1,0 +1,178 @@
+<section class="dashboard-page">
+
+  <div class="hero-card">
+    <div>
+      <p class="eyebrow">Welcome Back</p>
+      <h1>Banking Dashboard</h1>
+      <p class="hero-text">
+        Track account balances and move money instantly from one place.
+      </p>
+    </div>
+
+    <div class="balance-pill">
+      ₹25,000.00
+    </div>
+  </div>
+
+  <!-- Account Details -->
+  <div class="transactions-panel">
+
+    <div class="panel-header">
+      <h2>Account Details</h2>
+    </div>
+
+    <table width="100%" border="1" cellspacing="0" cellpadding="8">
+
+      <tr>
+        <th>Account ID</th>
+        <th>Account Holder</th>
+        <th>Account Number</th>
+        <th>Balance</th>
+      </tr>
+
+      <tr *ngFor="let account of accounts">
+
+        <td>{{ account.id }}</td>
+
+        <td>{{ account.accountHolderName }}</td>
+
+        <td>{{ account.accountNumber | maskAccount }}</td>
+
+        <td>₹{{ account.balance | currency:'INR' }}</td>
+
+      </tr>
+
+    </table>
+
+  </div>
+
+  <!-- Statistics -->
+  <div class="stats-grid">
+
+    <div class="stat-card accent-blue">
+      <span>Income</span>
+      <strong>₹8,240</strong>
+    </div>
+
+    <div class="stat-card accent-pink">
+      <span>Expenses</span>
+      <strong>₹3,140</strong>
+    </div>
+
+    <div class="stat-card accent-green">
+      <span>Savings</span>
+      <strong>₹2,900</strong>
+    </div>
+
+  </div>
+
+  <!-- Recent Activity -->
+  <div class="transactions-panel">
+
+    <div class="panel-header">
+      <h2>Recent Activity</h2>
+      <button type="button">Live</button>
+    </div>
+
+    <div class="transaction-list">
+
+      <div
+        class="transaction-item"
+        *ngFor="let transaction of transactions">
+
+        <div class="transaction-main">
+
+          <div
+            class="badge"
+            [ngClass]="transaction.type === 'Deposit' ? 'deposit' : 'withdraw'">
+
+            {{ transaction.type }}
+
+          </div>
+
+          <div>
+
+            <div class="title">
+              {{ transaction.type }} Activity
+            </div>
+
+            <div class="meta">
+              {{ transaction.date }}
+            </div>
+
+          </div>
+
+        </div>
+
+        <div
+          class="amount"
+          [ngClass]="transaction.type === 'Deposit' ? 'positive' : 'negative'">
+
+          {{ transaction.type === 'Deposit' ? '+' : '-' }}
+          {{ transaction.amount | currency:'INR' }}
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Fund Transfer -->
+  <form
+    class="transfer-card"
+    (ngSubmit)="transferFunds()">
+
+    <div class="panel-header">
+
+      <h2>Fund Transfer</h2>
+
+      <button
+        type="submit"
+        [disabled]="isTransferring">
+
+        {{ isTransferring ? 'Sending...' : 'Transfer' }}
+
+      </button>
+
+    </div>
+
+    <div class="form-grid">
+
+      <label>
+        From Account ID
+
+        <input
+          type="number"
+          name="fromAccountId"
+          [(ngModel)]="fromAccountId">
+      </label>
+
+      <label>
+        To Account ID
+
+        <input
+          type="number"
+          name="toAccountId"
+          [(ngModel)]="toAccountId">
+      </label>
+
+      <label>
+        Amount
+
+        <input
+          type="number"
+          name="amount"
+          [(ngModel)]="amount">
+      </label>
+
+    </div>
+
+    <p class="feedback">
+      {{ statusMessage }}
+    </p>
+
+  </form>
+
+</section>

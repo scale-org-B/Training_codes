@@ -1,0 +1,39 @@
+version: "3.8"
+services:
+  app:
+    build: ./app
+    container_name: nodeapp
+    depends_on:
+      - db
+    networks:
+      - mynet
+
+  db:
+    image: postgres:15
+    container_name: postgresdb
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: mydb
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    networks:
+      - mynet
+
+  nginx:
+    image: nginx:latest
+    container_name: nginxproxy
+    ports:
+      - "8085:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - app
+    networks:
+      - mynet
+
+volumes:
+  db_data:
+
+networks:
+  mynet:

@@ -1,0 +1,328 @@
+/* =========================
+   MAIN DASHBOARD
+========================= */
+
+.dashboard {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f4f7fb;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+.dashboard > h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+  font-size: 36px;
+}
+
+/* =========================
+   WELCOME SECTION
+========================= */
+
+.welcome {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.welcome h2 {
+  margin: 0 0 10px;
+  color: #111827;
+}
+
+.welcome p {
+  margin: 0;
+  color: #6b7280;
+}
+
+/* =========================
+   ACCOUNTS
+========================= */
+
+.accounts {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.accounts > h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+}
+
+.accounts > div {
+  padding: 20px;
+  margin-bottom: 15px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.accounts > div:last-child {
+  margin-bottom: 0;
+}
+
+.accounts h3 {
+  margin-top: 0;
+  color: #374151;
+}
+
+.accounts p {
+  margin: 8px 0;
+  color: #6b7280;
+}
+
+.accounts p:last-child {
+  font-size: 20px;
+  font-weight: bold;
+  color: #111827;
+}
+
+/* =========================
+   TRANSACTION FORM
+========================= */
+
+.transaction-form {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.transaction-form h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+}
+
+.transaction-form form {
+  display: grid;
+  gap: 18px;
+}
+
+.transaction-form label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+  color: #374151;
+}
+
+.transaction-form input,
+.transaction-form select {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.transaction-form input:focus,
+.transaction-form select:focus {
+  border-color: #2563eb;
+}
+
+.transaction-form button {
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.transaction-form button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================
+   TRANSACTION HISTORY
+========================= */
+
+.transaction-history {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.transaction-history h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+}
+
+/* No transactions */
+
+.no-transactions {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+/* Transaction list */
+
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Individual transaction */
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  background: #f9fafb;
+  border-radius: 10px;
+  border-left: 5px solid;
+  transition: 0.2s ease;
+}
+
+.transaction:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Transaction details */
+
+.transaction-details h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.transaction-details p {
+  margin: 5px 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.transaction-date {
+  font-size: 13px !important;
+}
+
+/* Transaction amount */
+
+.transaction-amount {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* =========================
+   CREDIT
+========================= */
+
+.transaction.credit {
+  border-left-color: #16a34a;
+}
+
+.transaction.credit .transaction-details h3,
+.transaction.credit .transaction-amount {
+  color: #16a34a;
+}
+
+/* =========================
+   DEBIT
+========================= */
+
+.transaction.debit {
+  border-left-color: #dc2626;
+}
+
+.transaction.debit .transaction-details h3,
+.transaction.debit .transaction-amount {
+  color: #dc2626;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 20px;
+  }
+
+  .dashboard > h1 {
+    font-size: 28px;
+  }
+
+  .welcome,
+  .accounts,
+  .transaction-form,
+  .transaction-history {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .transaction {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .transaction-amount {
+    font-size: 18px;
+  }
+}
+/* =========================
+   API ACCOUNT DETAILS
+========================= */
+
+.api-account {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.api-account h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.api-account-details {
+  padding: 20px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.api-account-details p {
+  margin: 10px 0;
+  color: #374151;
+}
+
+.api-loading {
+  text-align: center;
+  color: #6b7280;
+}
+
+.api-error {
+  text-align: center;
+  color: #dc2626 !important;
+  font-weight: bold;
+}

@@ -1,0 +1,24 @@
+---
+- name: Install IIS Web Server
+  win_feature:
+    name: Web-Server
+    state: present
+    include_management_tools: true
+
+- name: Deploy custom homepage
+  win_template:
+    src: index.html.j2
+    dest: C:\inetpub\wwwroot\index.html
+  notify: Restart IIS
+
+- name: Deploy custom IIS configuration file
+  win_copy:
+    src: custom-config.xml
+    dest: C:\inetpub\wwwroot\custom-config.xml
+  notify: Restart IIS
+
+- name: Ensure IIS service is running
+  win_service:
+    name: W3SVC
+    state: started
+    start_mode: auto

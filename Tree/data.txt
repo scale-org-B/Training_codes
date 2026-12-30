@@ -1,0 +1,2 @@
+Hello, Java!
+Character Input and Output
